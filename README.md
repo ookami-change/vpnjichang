@@ -4,7 +4,7 @@
 > 本仓库是一个「索引型」项目：收录各大机场/代理服务商的**推广（推荐）入口**，记录每条地址的用途、参数含义与核验状态。
 
 [![CI](https://github.com/Chenxiaoliu77/vpnjichang/actions/workflows/ci.yml/badge.svg)](https://github.com/Chenxiaoliu77/vpnjichang/actions/workflows/ci.yml)
-[![Last update](https://img.shields.io/badge/last%20update-2026--11--21-informational)](data/links.json)
+[![Last update](https://img.shields.io/badge/last%20update-2026--12--07-informational)](data/links.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
@@ -271,6 +271,7 @@
 - 月兔 VPN（Tsuki）按流量和有效期提供代理订阅，兼容 iPhone / iPad、安卓、Windows 与 Mac。
 - 收录地址为官网入口，URL 不含推广码或渠道参数。访问后进入登录页，使用邮箱注册或登录。
 - 登录后可购买、续订，并管理订阅链接、剩余流量与到期时间。iPhone / iPad 可使用 Shadowrocket 或 Hiddify，安卓可使用 Clash Meta，Windows 与 Mac 可使用 Clash Verge；第三方客户端费用不包含在订阅中。
+- 另有独立专线流量包 Luna：20/50/100 GiB，¥19/45/89，365 天有效、不按月清零；客户端显示为 tsuki-Luna，不影响现有套餐；复购累加流量并以本次购买日起重新计算 365 天；不参与邀请奖励。
 
 > 核验记录（2026-11-21，curl -L）：HTTP 200 → https://buddahs-temptation.win/tsuki/login。访问 /tsuki 依次返回 302、308，最终 HTTP 200 至 /tsuki/login；页面为邮箱登录与注册，地址无推广参数。
 >
